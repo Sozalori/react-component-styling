@@ -39,3 +39,45 @@
 .read-the-docs {
   color: #888;
 }
+
+.alert-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 700px;
+  margin: 24px auto;
+  box-sizing: border-box;
+}
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 20px;
+  border-radius: 12px;
+  color: #3a3a3a;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.alert-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.alert-error {
+  background-color: #f9c6c6;
+}
+
+.alert-warning {
+  background-color: #f9d9cb;
+}
+
+.alert-info {
+  background-color: #f9e8c8;
+}
+
+.alert-success {
+  background-color: #cef5cd;
+}
